@@ -1,0 +1,75 @@
+# Yeti Seal Spray Foam
+
+> Locally owned spray foam insulation company in Eastern Iowa. Open-cell and closed-cell foam and air sealing for homes, pole barns, shops, farm and commercial buildings. Free estimates. Phone 319-403-1836, email yetisealfoam@gmail.com. Monday to Friday 7am to 6pm, Saturday 8am to 2pm.
+
+Service area: Waterloo, Cedar Rapids, Dubuque, Iowa City, Decorah (Iowa) and the towns in between. Links below go to plain markdown copies. For the normal web page to cite or share, replace .md with a slash: /cost.md is /cost/. Prices on this site are national averages, not quotes from Yeti Seal.
+
+## Services
+
+- [Pole barn insulation](https://ahmadmundoc18-cpu.github.io/yetiseal/services/pole-barn.md): Stops the drip, holds the heat, takes up almost no room.
+- [Attic insulation](https://ahmadmundoc18-cpu.github.io/yetiseal/services/attic.md): The first place to look when the bills are high.
+- [Wall insulation](https://ahmadmundoc18-cpu.github.io/yetiseal/services/wall.md): Best while the studs are showing.
+- [Crawl space insulation](https://ahmadmundoc18-cpu.github.io/yetiseal/services/crawl-space.md): Warm the floor by sealing the walls under it.
+- [Basement and rim joist](https://ahmadmundoc18-cpu.github.io/yetiseal/services/basement.md): A small job that people feel right away.
+- [Garage and shop](https://ahmadmundoc18-cpu.github.io/yetiseal/services/garage-and-shop.md): Work in January without two sweatshirts.
+- [Commercial buildings](https://ahmadmundoc18-cpu.github.io/yetiseal/services/commercial.md): Warehouses, metal buildings, offices, cold rooms.
+- [Air sealing](https://ahmadmundoc18-cpu.github.io/yetiseal/services/air-sealing.md): Close the leaks without insulating the whole house.
+
+## Key pages
+
+- [Open-cell vs closed-cell](https://ahmadmundoc18-cpu.github.io/yetiseal/open-cell-vs-closed-cell.md): Comparison and where each one goes
+- [Cost](https://ahmadmundoc18-cpu.github.io/yetiseal/cost.md): Board-foot math and national price ranges
+- [Answers](https://ahmadmundoc18-cpu.github.io/yetiseal/answers.md): Short answers with sources: cost, safety, moisture, code, winter work
+- [Service area](https://ahmadmundoc18-cpu.github.io/yetiseal/service-area.md): Where Yeti Seal works
+- [About](https://ahmadmundoc18-cpu.github.io/yetiseal/about.md): Who Yeti Seal is and how a job runs
+- [Free estimate](https://ahmadmundoc18-cpu.github.io/yetiseal/estimate.md): Phone, email and what to send
+
+## Cities
+
+- [Waterloo](https://ahmadmundoc18-cpu.github.io/yetiseal/service-area/waterloo.md): Housing age, climate, permits and utilities in Black Hawk County
+- [Cedar Rapids](https://ahmadmundoc18-cpu.github.io/yetiseal/service-area/cedar-rapids.md): Housing age, climate, permits and utilities in Linn County
+- [Dubuque](https://ahmadmundoc18-cpu.github.io/yetiseal/service-area/dubuque.md): Housing age, climate, permits and utilities in Dubuque County
+- [Iowa City](https://ahmadmundoc18-cpu.github.io/yetiseal/service-area/iowa-city.md): Housing age, climate, permits and utilities in Johnson County
+- [Decorah](https://ahmadmundoc18-cpu.github.io/yetiseal/service-area/decorah.md): Housing age, climate, permits and utilities in Winneshiek County
+
+## Guides
+
+- [Air sealing vs. insulation: why your home needs both](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/air-sealing-vs-insulation.md): Insulation slows heat; air sealing stops heated air from escaping. See why Iowa homes need both, which leaks to seal first, and where spray foam fits.
+- [Attic ductwork heat loss: where your heat is going](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/attic-ductwork-heat-loss.md): Ducts in a cold attic lose heat through leaky joints and thin walls. Compare five fixes, from sealing with mastic to spray foam on the roof deck.
+- [Attic floor or roof deck: where the foam should go](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/vented-or-unvented-attic.md): Should you spray foam the attic floor or the underside of the roof? How each one works in an Iowa winter, what it costs you, and the moisture rules.
+- [Attic frost on roof sheathing: causes and fixes](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/attic-frost-roof-sheathing.md): Frost on roof sheathing means warm, moist house air is leaking into the attic. Learn the main causes, what it can damage, and the order to fix it in.
+- [Barndominium walls: spray foam with liner panel vs. drywall](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/barndominium-wall-assemblies.md): Steel liner panel or framed drywall over spray foam? Compare durability, wiring space, fire rules and moisture for barndominium shops and living areas.
+- [Basement wall insulation: spray foam vs. board vs. batts](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/basement-wall-insulation-options.md): Closed-cell spray foam, rigid foam board or fiberglass batts for an Iowa basement? Compare R-value, air sealing, moisture risk, rim joists and cost.
+- [Bathroom exhaust fans and attic moisture problems](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/bathroom-fan-attic-moisture.md): A bath fan that vents into the attic causes frost, drips and mold. Learn how to check your fan duct, the right way to route it, and what else to seal.
+- [Can you spray foam existing walls? Retrofit options](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/insulating-existing-walls-retrofit.md): Standard spray foam needs an open wall. Compare your retrofit options: open from inside, open during re-siding, injection foam or dense-pack cellulose.
+- [Can you spray foam in an Iowa winter?](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/spray-foam-in-winter.md): Yes, within limits. What cold does to spray foam, why the surface temperature matters more than the air, and how to get a barn or house ready for a winter job.
+- [Chimney chase and fireplace air leaks](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/chimney-chase-fireplace-air-leaks.md): The gap around a chimney or fireplace chase can be a major air leak. See how to seal it safely with sheet metal, and where spray foam does and doesn't go.
+- [Closed-cell foam on steel buildings: how thick to spray](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/closed-cell-foam-steel-buildings-thickness.md): How thick should closed-cell foam be on a steel building? Typical thickness for condensation control, heated shops and living space, plus coverage tips.
+- [Closed-cell spray foam for coolers and cold storage](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/cold-storage-cooler-spray-foam.md): Building a walk-in cooler or cold room? See why closed-cell foam suits it, plus the floor, door, finish and refrigeration details to plan first.
+- [Cold bonus room? How to fix knee walls and attic gaps](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/cold-bonus-room-knee-walls.md): A cold bonus room usually comes down to knee walls and open joist bays that let attic air in. Compare two ways to fix it and what to check first.
+- [Cold room over the garage? How to fix the floor](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/cold-room-over-garage-floor.md): Why rooms over garages have cold floors, and how closed-cell foam under the subfloor and at the rim fixes drafts. Includes fire separation basics.
+- [Commercial spray foam: thermal barrier and code basics](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/commercial-spray-foam-code-basics.md): When does spray foam need a thermal barrier or ignition barrier in a commercial building? Plain-language code basics for Iowa owners and contractors.
+- [Crawl space encapsulation vs. spray foam on walls](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/crawl-space-encapsulation-vs-spray-foam.md): Encapsulation controls ground moisture; spray foam on the walls insulates and air seals. See how the two work together in an Iowa crawl space.
+- [Does spray foam keep mice and insects out?](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/does-spray-foam-keep-pests-out.md): Spray foam seals the gaps mice and insects use, but rodents can chew through it. See where it helps, what to pair it with, and a sealing checklist.
+- [Heating an insulated shop: heater size and running cost](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/heating-an-insulated-shop.md): See how insulation shrinks shop heat loss with simple BTU math, how it changes heater size, and which heater types suit an insulated steel building.
+- [Home energy audits and blower door tests explained](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/home-energy-audit-blower-door-test.md): What happens in a home energy audit, how a blower door test works, what CFM50 and ACH50 mean, and how to turn the results into an insulation plan.
+- [How long to stay out after spray foam](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/re-entry-time-after-spray-foam.md): Plan to be out of the house during spray foam work and for at least 24 hours after. Who sets that time, what ventilation does, and what to do about a smell.
+- [How to compare spray foam quotes](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/how-to-compare-spray-foam-quotes.md): Two spray foam quotes can be thousands apart for the same building. Check foam type, thickness, board feet and what is left out, and ask these questions.
+- [Ice dams in Iowa: causes and the attic air sealing fix](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/ice-dams-attic-air-sealing-iowa.md): Ice dams form when attic heat melts roof snow that refreezes at the eaves. Learn the causes, the warning signs, and why air sealing comes first.
+- [Insulating a garage for winter use in Iowa](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/insulating-garage-for-winter-use.md): Plan a warm winter garage: insulate walls and ceiling, deal with the overhead door, control snowmelt moisture, and choose a safely vented heater.
+- [Insulating a sunroom or three-season porch in Iowa](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/insulating-sunroom-three-season-porch.md): Make a sunroom or three-season porch usable longer: where the heat goes, how to insulate roof, floor and kneewalls, and when a permit may apply.
+- [Insulating cathedral and vaulted ceilings in Iowa](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/cathedral-vaulted-ceiling-insulation.md): Vaulted ceilings only have rafter depth to work with. Compare vented and unvented assemblies, open-cell and closed-cell foam, and when to insulate.
+- [Insulating churches, halls, and historic buildings](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/church-historic-building-insulation.md): Where to start insulating a church, hall or historic building: attic first, careful masonry decisions, bell towers, approvals and committee planning.
+- [Insulating floors over unheated spaces and cantilevers](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/insulating-floors-over-unheated-spaces.md): Cold floor over a crawl space, porch, bump-out or overhang? Learn why batts fail there and how closed-cell foam seals the subfloor and rim.
+- [Insulating hangars and large-door buildings in Iowa](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/hangar-large-door-building-insulation.md): How to insulate a hangar or large-door building: stop roof condensation, seal bifold, hydraulic and sliding doors, and plan heat, slab and fire code.
+- [Insulating overhead and sliding doors on ag shops](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/insulating-shop-overhead-sliding-doors.md): Big shop doors leak air at the header, jambs and bottom. Learn how to seal and insulate overhead and sliding doors without throwing off the springs.
+- [Insulation tax credits in 2026: what changed](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/insulation-tax-credit-2026-changes.md): The federal 25C insulation credit ended for work placed in service after December 31, 2025. See what changed and what to ask your tax professional.
+- [Iowa utility rebates for insulation: how to check](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/iowa-insulation-utility-rebates.md): Insulation rebates in Iowa depend on your utility and change often. Follow five steps to check what's offered, get pre-approval and keep the right records.
+- [Planning barndominium insulation before you build](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/barndominium-insulation-planning.md): Eight insulation decisions to settle before you order a barndominium kit: blanket, wall depth, roof, slab, HVAC, shop wall, code and foam type.
+- [Spray foam and fire: what has to be covered](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/spray-foam-fire-safety.md): Spray foam burns if it is left exposed to flame, so codes require a cover. What a thermal barrier is, where a lighter ignition barrier is allowed, and why.
+- [Spray foam vs fiberglass vs cellulose](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/spray-foam-vs-fiberglass-vs-cellulose.md): An honest comparison of spray foam, fiberglass batts and blown cellulose: air sealing, moisture, cost and where each one makes sense in an Iowa building.
+- [Why your pole barn roof drips and how to stop it](https://ahmadmundoc18-cpu.github.io/yetiseal/guides/pole-barn-condensation.md): Pole barn roof condensation explained: why bare steel sweats, what spray foam fixes, what it does not, and how to cut the moisture inside the building.
+
+## Optional
+
+- [Everything in one file](https://ahmadmundoc18-cpu.github.io/yetiseal/llms-full.txt)
